@@ -1,0 +1,77 @@
+/* client/src/styles/darkMode.css */
+.dark-mode {
+    --light: #1f2937;
+    --dark: #f9fafb;
+    --border: #374151;
+}
+
+.dark-mode .stat-card,
+.dark-mode .investment-card,
+.dark-mode .portfolio-summary,
+.dark-mode .performance-chart,
+.dark-mode .asset-allocation,
+.dark-mode .modal-content,
+.dark-mode .summary-card,
+.dark-mode .performer-card {
+    background: #1f2937;
+}
+
+.dark-mode .navbar {
+    background: #111827;
+}
+
+.dark-mode .summary-title,
+.dark-mode .performer-label,
+.dark-mode .detail-row span {
+    color: #9ca3af;
+}
+
+.dark-mode .summary-value,
+.dark-mode .performer-name,
+.dark-mode .investment-name h4,
+.dark-mode .detail-row strong,
+.dark-mode .modal-header h2 {
+    color: #f9fafb;
+}
+
+.dark-mode .investment-icon {
+    background: #374151;
+}
+
+.dark-mode .form-row input,
+.dark-mode .form-row select {
+    background: #374151;
+    border-color: #4b5563;
+    color: #f9fafb;
+}
+
+.dark-mode .detail-row.profit-loss {
+    border-top-color: #374151;
+}
+
+.dark-mode .auth-card {
+    background: #1f2937;
+}
+
+.dark-mode .auth-header h2 {
+    color: #f9fafb;
+}
+
+.dark-mode .auth-header p {
+    color: #9ca3af;
+}
+
+.dark-mode .form-group label {
+    color: #e5e7eb;
+}
+
+.dark-mode .form-group input {
+    background: #374151;
+    border-color: #4b5563;
+    color: #f9fafb;
+}
+
+.dark-mode .empty-state {
+    background: #1f2937;
+    color: #9ca3af;
+}
